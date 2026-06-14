@@ -1,0 +1,151 @@
+/* ===== ABOUT CONTAINER ===== */
+.about-container {
+  margin: -40px; /* Counteract App.css global padding */
+  padding: 40px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* keeps footer at bottom */
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== TITLE ===== */
+.about-title {
+  text-align: center;
+  font-size: 46px;
+  margin-bottom: 40px;
+  font-weight: bold;
+  color: #222;
+  text-shadow: 0 0 10px orange,
+               0 0 20px rgb(240, 206, 16),
+               0 0 30px #f97e26a2;
+  animation: fadeInDown 1.2s ease;
+}
+
+/* ===== VERTICAL SECTIONS ===== */
+.about-section {
+  text-align: center;
+  animation: fadeIn 1.2s ease;
+}
+
+.about-section img {
+  width: 100%;
+  max-width: 900px;   /* ✅ larger image size */
+  height: auto;
+  border-radius: 20px;
+  object-fit: cover;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.4s ease;
+}
+
+.about-section img:hover {
+  transform: scale(1.05);
+}
+
+.about-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.about-section p {
+  font-size: 17px;
+  color: #444;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 0 0 20px 20px;
+  margin-top: auto;
+  box-shadow: 0 8px 20px rgba(255,106,0,0.3);
+  animation: fadeIn 1.5s ease;
+}
+
+.footer-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-size: 15px;
+  color: #f1f1f1;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.social-icons a {
+  margin: 0 12px;
+  color: #fff;
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #222;
+  transform: scale(1.2);
+}
+
+.footer-line {
+  border: 0.5px solid #fff;
+  margin: 20px 0;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #f1f1f1;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #222;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .about-section img {
+    max-width: 100%;
+  }
+
+  .about-section h2 {
+    font-size: 22px;
+  }
+
+  .about-section p {
+    font-size: 15px;
+  }
+
+  .footer {
+    padding: 30px 15px;
+  }
+}
